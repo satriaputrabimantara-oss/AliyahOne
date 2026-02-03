@@ -1,0 +1,8 @@
+{
+  "name": "AliyahOne AI - Asisten Belajar Cerdas",
+  "description": "Asisten belajar cerdas khusus untuk siswa SMA, membantu menjelaskan konsep sulit, menyelesaikan soal matematika/sains, dan menyusun rencana belajar yang efektif dengan teknologi Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
